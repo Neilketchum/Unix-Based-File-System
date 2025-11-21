@@ -1,0 +1,4 @@
+CREATE U SAMPLE
+WRITE 10 'HelloWorld'
+CLOSE
+
